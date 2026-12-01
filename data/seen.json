@@ -1,57 +1,5 @@
 [
   {
-    "url": "https://arxiv.org/abs/2609.10854",
-    "seen_at": "2026-11-23T23:02:15.113149+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.27095",
-    "seen_at": "2026-11-23T23:02:15.113149+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.27041",
-    "seen_at": "2026-11-23T23:02:15.113149+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.27270",
-    "seen_at": "2026-11-23T23:02:15.113149+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.27567",
-    "seen_at": "2026-11-23T23:02:15.113149+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2603.25063",
-    "seen_at": "2026-11-23T23:02:15.113149+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2608.15012",
-    "seen_at": "2026-11-23T23:02:15.113149+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.26717",
-    "seen_at": "2026-11-23T23:02:15.113149+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.26998",
-    "seen_at": "2026-11-23T23:02:15.113149+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.26824",
-    "seen_at": "2026-11-23T23:02:15.113149+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.26739",
-    "seen_at": "2026-11-23T23:02:15.113149+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.27088",
-    "seen_at": "2026-11-23T23:02:15.113149+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html",
-    "seen_at": "2026-11-23T23:02:15.113149+00:00"
-  },
-  {
     "url": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
     "seen_at": "2026-11-24T21:42:19.074781+00:00"
   },
@@ -166,5 +114,53 @@
   {
     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
     "seen_at": "2026-11-28T19:17:52.031640+00:00"
+  },
+  {
+    "url": "https://github.com/advisories/ghsa-qwwm-vrm9-4mw8",
+    "seen_at": "2026-12-01T00:37:36.114251+00:00"
+  },
+  {
+    "url": "https://github.com/advisories/ghsa-f8rf-rcrx-h6r9",
+    "seen_at": "2026-12-01T00:37:36.114251+00:00"
+  },
+  {
+    "url": "https://github.com/advisories/ghsa-vpgh-g3jg-ggx9",
+    "seen_at": "2026-12-01T00:37:36.114251+00:00"
+  },
+  {
+    "url": "https://github.com/advisories/ghsa-mf4q-589h-8gwx",
+    "seen_at": "2026-12-01T00:37:36.114251+00:00"
+  },
+  {
+    "url": "https://github.com/advisories/ghsa-4jx9-2fwj-pg4j",
+    "seen_at": "2026-12-01T00:37:36.114251+00:00"
+  },
+  {
+    "url": "https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering",
+    "seen_at": "2026-12-01T00:37:36.114251+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+    "seen_at": "2026-12-01T00:37:36.114251+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+    "seen_at": "2026-12-01T00:37:36.114251+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+    "seen_at": "2026-12-01T00:37:36.114251+00:00"
+  },
+  {
+    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
+    "seen_at": "2026-12-01T00:37:36.114251+00:00"
+  },
+  {
+    "url": "https://news.ycombinator.com/item",
+    "seen_at": "2026-12-01T00:37:36.114251+00:00"
+  },
+  {
+    "url": "https://weights-as-code.pages.dev",
+    "seen_at": "2026-12-01T00:37:36.114251+00:00"
   }
 ]
