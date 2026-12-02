@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
-    "seen_at": "2026-11-24T21:42:19.074781+00:00"
-  },
-  {
-    "url": "https://github.com/advisories/ghsa-c4hm-4h84-2cf3",
-    "seen_at": "2026-11-24T21:42:19.074781+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html",
-    "seen_at": "2026-11-24T21:42:19.074781+00:00"
-  },
-  {
     "url": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
     "seen_at": "2026-11-25T20:49:44.033620+00:00"
   },
@@ -162,5 +150,57 @@
   {
     "url": "https://weights-as-code.pages.dev",
     "seen_at": "2026-12-01T00:37:36.114251+00:00"
+  },
+  {
+    "url": "https://github.com/advisories/ghsa-cjhf-76h2-4hwg",
+    "seen_at": "2026-12-02T09:44:04.900099+00:00"
+  },
+  {
+    "url": "https://github.com/advisories/ghsa-8xwq-xv2x-853r",
+    "seen_at": "2026-12-02T09:44:04.900099+00:00"
+  },
+  {
+    "url": "https://github.com/advisories/ghsa-r2qv-x3rg-p49m",
+    "seen_at": "2026-12-02T09:44:04.900099+00:00"
+  },
+  {
+    "url": "https://github.com/advisories/ghsa-2vj2-hwgx-6f23",
+    "seen_at": "2026-12-02T09:44:04.900099+00:00"
+  },
+  {
+    "url": "https://github.com/advisories/ghsa-r32g-3hfv-h4jj",
+    "seen_at": "2026-12-02T09:44:04.900099+00:00"
+  },
+  {
+    "url": "https://github.com/advisories/ghsa-5xhm-p3jx-2fmc",
+    "seen_at": "2026-12-02T09:44:04.900099+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+    "seen_at": "2026-12-02T09:44:04.900099+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+    "seen_at": "2026-12-02T09:44:04.900099+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+    "seen_at": "2026-12-02T09:44:04.900099+00:00"
+  },
+  {
+    "url": "https://isc.sans.edu/diary/rss/33562",
+    "seen_at": "2026-12-02T09:44:04.900099+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+    "seen_at": "2026-12-02T09:44:04.900099+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+    "seen_at": "2026-12-02T09:44:04.900099+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+    "seen_at": "2026-12-02T09:44:04.900099+00:00"
   }
 ]
