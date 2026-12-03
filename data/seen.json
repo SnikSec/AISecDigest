@@ -1,13 +1,5 @@
 [
   {
-    "url": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
-    "seen_at": "2026-11-25T20:49:44.033620+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-    "seen_at": "2026-11-25T20:49:44.033620+00:00"
-  },
-  {
     "url": "https://arxiv.org/abs/2512.14166",
     "seen_at": "2026-11-26T20:41:44.080728+00:00"
   },
@@ -202,5 +194,41 @@
   {
     "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
     "seen_at": "2026-12-02T09:44:04.900099+00:00"
+  },
+  {
+    "url": "https://github.com/advisories/ghsa-wfmg-598x-58c5",
+    "seen_at": "2026-12-03T14:06:20.992112+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+    "seen_at": "2026-12-03T14:06:20.992112+00:00"
+  },
+  {
+    "url": "https://isc.sans.edu/diary/rss/33570",
+    "seen_at": "2026-12-03T14:06:20.992112+00:00"
+  },
+  {
+    "url": "https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute",
+    "seen_at": "2026-12-03T14:06:20.992112+00:00"
+  },
+  {
+    "url": "https://gomodel.enterpilot.io",
+    "seen_at": "2026-12-03T14:06:20.992112+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+    "seen_at": "2026-12-03T14:06:20.992112+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+    "seen_at": "2026-12-03T14:06:20.992112+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+    "seen_at": "2026-12-03T14:06:20.992112+00:00"
+  },
+  {
+    "url": "https://subq.ai",
+    "seen_at": "2026-12-03T14:06:20.992112+00:00"
   }
 ]
