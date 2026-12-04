@@ -1,57 +1,5 @@
 [
   {
-    "url": "https://arxiv.org/abs/2512.14166",
-    "seen_at": "2026-11-26T20:41:44.080728+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.31682",
-    "seen_at": "2026-11-26T20:41:44.080728+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.13960",
-    "seen_at": "2026-11-26T20:41:44.080728+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.33605",
-    "seen_at": "2026-11-26T20:41:44.080728+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2609.38270",
-    "seen_at": "2026-11-26T20:41:44.080728+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.32046",
-    "seen_at": "2026-11-26T20:41:44.080728+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.31338",
-    "seen_at": "2026-11-26T20:41:44.080728+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.31254",
-    "seen_at": "2026-11-26T20:41:44.080728+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.33010",
-    "seen_at": "2026-11-26T20:41:44.080728+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.33486",
-    "seen_at": "2026-11-26T20:41:44.080728+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2603.00318",
-    "seen_at": "2026-11-26T20:41:44.080728+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.33243",
-    "seen_at": "2026-11-26T20:41:44.080728+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-    "seen_at": "2026-11-26T20:41:44.080728+00:00"
-  },
-  {
     "url": "https://arxiv.org/abs/2611.33926",
     "seen_at": "2026-11-27T20:27:43.349597+00:00"
   },
@@ -230,5 +178,45 @@
   {
     "url": "https://subq.ai",
     "seen_at": "2026-12-03T14:06:20.992112+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.04826",
+    "seen_at": "2026-12-04T20:03:27.043181+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2611.33605",
+    "seen_at": "2026-12-04T20:03:27.043181+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.05468",
+    "seen_at": "2026-12-04T20:03:27.043181+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.05556",
+    "seen_at": "2026-12-04T20:03:27.043181+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.04546",
+    "seen_at": "2026-12-04T20:03:27.043181+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.05593",
+    "seen_at": "2026-12-04T20:03:27.043181+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+    "seen_at": "2026-12-04T20:03:27.043181+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+    "seen_at": "2026-12-04T20:03:27.043181+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+    "seen_at": "2026-12-04T20:03:27.043181+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+    "seen_at": "2026-12-04T20:03:27.043181+00:00"
   }
 ]
