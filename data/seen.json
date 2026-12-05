@@ -1,49 +1,5 @@
 [
   {
-    "url": "https://arxiv.org/abs/2611.33926",
-    "seen_at": "2026-11-27T20:27:43.349597+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2508.20637",
-    "seen_at": "2026-11-27T20:27:43.349597+00:00"
-  },
-  {
-    "url": "https://github.com/mitre-atlas/atlas-data/releases/tag/v2026.11",
-    "seen_at": "2026-11-27T20:27:43.349597+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.34254",
-    "seen_at": "2026-11-27T20:27:43.349597+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.33238",
-    "seen_at": "2026-11-27T20:27:43.349597+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.34181",
-    "seen_at": "2026-11-27T20:27:43.349597+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2511.18467",
-    "seen_at": "2026-11-27T20:27:43.349597+00:00"
-  },
-  {
-    "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp",
-    "seen_at": "2026-11-27T20:27:43.349597+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-    "seen_at": "2026-11-27T20:27:43.349597+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-    "seen_at": "2026-11-27T20:27:43.349597+00:00"
-  },
-  {
-    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
-    "seen_at": "2026-11-28T19:17:52.031640+00:00"
-  },
-  {
     "url": "https://github.com/advisories/ghsa-qwwm-vrm9-4mw8",
     "seen_at": "2026-12-01T00:37:36.114251+00:00"
   },
@@ -218,5 +174,29 @@
   {
     "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
     "seen_at": "2026-12-04T20:03:27.043181+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+    "seen_at": "2026-12-05T19:40:37.395354+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "seen_at": "2026-12-05T19:40:37.395354+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+    "seen_at": "2026-12-05T19:40:37.395354+00:00"
+  },
+  {
+    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+    "seen_at": "2026-12-05T19:40:37.395354+00:00"
+  },
+  {
+    "url": "https://github.com/needlestack/lest-c64",
+    "seen_at": "2026-12-05T19:40:37.395354+00:00"
+  },
+  {
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "seen_at": "2026-12-05T19:40:37.395354+00:00"
   }
 ]
