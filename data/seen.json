@@ -1,53 +1,5 @@
 [
   {
-    "url": "https://github.com/advisories/ghsa-qwwm-vrm9-4mw8",
-    "seen_at": "2026-12-01T00:37:36.114251+00:00"
-  },
-  {
-    "url": "https://github.com/advisories/ghsa-f8rf-rcrx-h6r9",
-    "seen_at": "2026-12-01T00:37:36.114251+00:00"
-  },
-  {
-    "url": "https://github.com/advisories/ghsa-vpgh-g3jg-ggx9",
-    "seen_at": "2026-12-01T00:37:36.114251+00:00"
-  },
-  {
-    "url": "https://github.com/advisories/ghsa-mf4q-589h-8gwx",
-    "seen_at": "2026-12-01T00:37:36.114251+00:00"
-  },
-  {
-    "url": "https://github.com/advisories/ghsa-4jx9-2fwj-pg4j",
-    "seen_at": "2026-12-01T00:37:36.114251+00:00"
-  },
-  {
-    "url": "https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering",
-    "seen_at": "2026-12-01T00:37:36.114251+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-    "seen_at": "2026-12-01T00:37:36.114251+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-    "seen_at": "2026-12-01T00:37:36.114251+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-    "seen_at": "2026-12-01T00:37:36.114251+00:00"
-  },
-  {
-    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
-    "seen_at": "2026-12-01T00:37:36.114251+00:00"
-  },
-  {
-    "url": "https://news.ycombinator.com/item",
-    "seen_at": "2026-12-01T00:37:36.114251+00:00"
-  },
-  {
-    "url": "https://weights-as-code.pages.dev",
-    "seen_at": "2026-12-01T00:37:36.114251+00:00"
-  },
-  {
     "url": "https://github.com/advisories/ghsa-cjhf-76h2-4hwg",
     "seen_at": "2026-12-02T09:44:04.900099+00:00"
   },
@@ -198,5 +150,77 @@
   {
     "url": "https://drawsolve.com/blog/building-with-ai",
     "seen_at": "2026-12-05T19:40:37.395354+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.06948",
+    "seen_at": "2026-12-08T00:57:12.867506+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+    "seen_at": "2026-12-08T00:57:12.867506+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2608.21049",
+    "seen_at": "2026-12-08T00:57:12.867506+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2611.23844",
+    "seen_at": "2026-12-08T00:57:12.867506+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2611.37500",
+    "seen_at": "2026-12-08T00:57:12.867506+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2611.31744",
+    "seen_at": "2026-12-08T00:57:12.867506+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+    "seen_at": "2026-12-08T00:57:12.867506+00:00"
+  },
+  {
+    "url": "https://isc.sans.edu/diary/rss/33582",
+    "seen_at": "2026-12-08T00:57:12.867506+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.07614",
+    "seen_at": "2026-12-08T00:57:12.867506+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.06638",
+    "seen_at": "2026-12-08T00:57:12.867506+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.07943",
+    "seen_at": "2026-12-08T00:57:12.867506+00:00"
+  },
+  {
+    "url": "https://github.com/advisories/ghsa-x88r-fhx7-52h6",
+    "seen_at": "2026-12-08T00:57:12.867506+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2604.02490",
+    "seen_at": "2026-12-08T00:57:12.867506+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+    "seen_at": "2026-12-08T00:57:12.867506+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.06438",
+    "seen_at": "2026-12-08T00:57:12.867506+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.07401",
+    "seen_at": "2026-12-08T00:57:12.867506+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.06430",
+    "seen_at": "2026-12-08T00:57:12.867506+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+    "seen_at": "2026-12-08T00:57:12.867506+00:00"
   }
 ]
