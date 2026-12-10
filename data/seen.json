@@ -1,57 +1,5 @@
 [
   {
-    "url": "https://github.com/advisories/ghsa-cjhf-76h2-4hwg",
-    "seen_at": "2026-12-02T09:44:04.900099+00:00"
-  },
-  {
-    "url": "https://github.com/advisories/ghsa-8xwq-xv2x-853r",
-    "seen_at": "2026-12-02T09:44:04.900099+00:00"
-  },
-  {
-    "url": "https://github.com/advisories/ghsa-r2qv-x3rg-p49m",
-    "seen_at": "2026-12-02T09:44:04.900099+00:00"
-  },
-  {
-    "url": "https://github.com/advisories/ghsa-2vj2-hwgx-6f23",
-    "seen_at": "2026-12-02T09:44:04.900099+00:00"
-  },
-  {
-    "url": "https://github.com/advisories/ghsa-r32g-3hfv-h4jj",
-    "seen_at": "2026-12-02T09:44:04.900099+00:00"
-  },
-  {
-    "url": "https://github.com/advisories/ghsa-5xhm-p3jx-2fmc",
-    "seen_at": "2026-12-02T09:44:04.900099+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-    "seen_at": "2026-12-02T09:44:04.900099+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-    "seen_at": "2026-12-02T09:44:04.900099+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-    "seen_at": "2026-12-02T09:44:04.900099+00:00"
-  },
-  {
-    "url": "https://isc.sans.edu/diary/rss/33562",
-    "seen_at": "2026-12-02T09:44:04.900099+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-    "seen_at": "2026-12-02T09:44:04.900099+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-    "seen_at": "2026-12-02T09:44:04.900099+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-    "seen_at": "2026-12-02T09:44:04.900099+00:00"
-  },
-  {
     "url": "https://github.com/advisories/ghsa-wfmg-598x-58c5",
     "seen_at": "2026-12-03T14:06:20.992112+00:00"
   },
@@ -262,5 +210,77 @@
   {
     "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
     "seen_at": "2026-12-08T22:48:01.122591+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.11826",
+    "seen_at": "2026-12-10T01:56:47.382858+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.11767",
+    "seen_at": "2026-12-10T01:56:47.382858+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.13651",
+    "seen_at": "2026-12-10T01:56:47.382858+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.13035",
+    "seen_at": "2026-12-10T01:56:47.382858+00:00"
+  },
+  {
+    "url": "https://github.com/advisories/ghsa-jwj7-74jh-p5c4",
+    "seen_at": "2026-12-10T01:56:47.382858+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2607.29422",
+    "seen_at": "2026-12-10T01:56:47.382858+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.12784",
+    "seen_at": "2026-12-10T01:56:47.382858+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.13578",
+    "seen_at": "2026-12-10T01:56:47.382858+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2601.22240",
+    "seen_at": "2026-12-10T01:56:47.382858+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.12274",
+    "seen_at": "2026-12-10T01:56:47.382858+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.12436",
+    "seen_at": "2026-12-10T01:56:47.382858+00:00"
+  },
+  {
+    "url": "https://github.com/advisories/ghsa-m9x7-h9px-p447",
+    "seen_at": "2026-12-10T01:56:47.382858+00:00"
+  },
+  {
+    "url": "https://github.com/advisories/ghsa-8xjg-jpfh-5257",
+    "seen_at": "2026-12-10T01:56:47.382858+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.11742",
+    "seen_at": "2026-12-10T01:56:47.382858+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2511.05269",
+    "seen_at": "2026-12-10T01:56:47.382858+00:00"
+  },
+  {
+    "url": "https://github.com/advisories/ghsa-3pfc-79r8-p8r7",
+    "seen_at": "2026-12-10T01:56:47.382858+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+    "seen_at": "2026-12-10T01:56:47.382858+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+    "seen_at": "2026-12-10T01:56:47.382858+00:00"
   }
 ]
