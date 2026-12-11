@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://github.com/advisories/ghsa-wfmg-598x-58c5",
-    "seen_at": "2026-12-03T14:06:20.992112+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-    "seen_at": "2026-12-03T14:06:20.992112+00:00"
-  },
-  {
-    "url": "https://isc.sans.edu/diary/rss/33570",
-    "seen_at": "2026-12-03T14:06:20.992112+00:00"
-  },
-  {
-    "url": "https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute",
-    "seen_at": "2026-12-03T14:06:20.992112+00:00"
-  },
-  {
-    "url": "https://gomodel.enterpilot.io",
-    "seen_at": "2026-12-03T14:06:20.992112+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-    "seen_at": "2026-12-03T14:06:20.992112+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-    "seen_at": "2026-12-03T14:06:20.992112+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-    "seen_at": "2026-12-03T14:06:20.992112+00:00"
-  },
-  {
-    "url": "https://subq.ai",
-    "seen_at": "2026-12-03T14:06:20.992112+00:00"
-  },
-  {
     "url": "https://arxiv.org/abs/2612.04826",
     "seen_at": "2026-12-04T20:03:27.043181+00:00"
   },
@@ -282,5 +246,65 @@
   {
     "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
     "seen_at": "2026-12-10T01:56:47.382858+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2607.08495",
+    "seen_at": "2026-12-11T04:59:25.479559+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.14029",
+    "seen_at": "2026-12-11T04:59:25.479559+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.15411",
+    "seen_at": "2026-12-11T04:59:25.479559+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.14289",
+    "seen_at": "2026-12-11T04:59:25.479559+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2611.31338",
+    "seen_at": "2026-12-11T04:59:25.479559+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.13899",
+    "seen_at": "2026-12-11T04:59:25.479559+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2606.16062",
+    "seen_at": "2026-12-11T04:59:25.479559+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.14384",
+    "seen_at": "2026-12-11T04:59:25.479559+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2609.06500",
+    "seen_at": "2026-12-11T04:59:25.479559+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+    "seen_at": "2026-12-11T04:59:25.479559+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2609.01023",
+    "seen_at": "2026-12-11T04:59:25.479559+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.15274",
+    "seen_at": "2026-12-11T04:59:25.479559+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.10582",
+    "seen_at": "2026-12-11T04:59:25.479559+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+    "seen_at": "2026-12-11T04:59:25.479559+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+    "seen_at": "2026-12-11T04:59:25.479559+00:00"
   }
 ]
