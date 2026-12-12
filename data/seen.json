@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://arxiv.org/abs/2612.04826",
-    "seen_at": "2026-12-04T20:03:27.043181+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.33605",
-    "seen_at": "2026-12-04T20:03:27.043181+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.05468",
-    "seen_at": "2026-12-04T20:03:27.043181+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.05556",
-    "seen_at": "2026-12-04T20:03:27.043181+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.04546",
-    "seen_at": "2026-12-04T20:03:27.043181+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.05593",
-    "seen_at": "2026-12-04T20:03:27.043181+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-    "seen_at": "2026-12-04T20:03:27.043181+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-    "seen_at": "2026-12-04T20:03:27.043181+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-    "seen_at": "2026-12-04T20:03:27.043181+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-    "seen_at": "2026-12-04T20:03:27.043181+00:00"
-  },
-  {
     "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
     "seen_at": "2026-12-05T19:40:37.395354+00:00"
   },
@@ -306,5 +266,61 @@
   {
     "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
     "seen_at": "2026-12-11T04:59:25.479559+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.16953",
+    "seen_at": "2026-12-12T04:46:10.383661+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2609.16635",
+    "seen_at": "2026-12-12T04:46:10.383661+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2609.14079",
+    "seen_at": "2026-12-12T04:46:10.383661+00:00"
+  },
+  {
+    "url": "https://github.com/advisories/ghsa-4pxc-9x5p-39fc",
+    "seen_at": "2026-12-12T04:46:10.383661+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.16751",
+    "seen_at": "2026-12-12T04:46:10.383661+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.15715",
+    "seen_at": "2026-12-12T04:46:10.383661+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2606.13385",
+    "seen_at": "2026-12-12T04:46:10.383661+00:00"
+  },
+  {
+    "url": "https://github.com/advisories/ghsa-xv5j-cwgj-22r4",
+    "seen_at": "2026-12-12T04:46:10.383661+00:00"
+  },
+  {
+    "url": "https://github.com/advisories/ghsa-hvvp-67p3-j379",
+    "seen_at": "2026-12-12T04:46:10.383661+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.15974",
+    "seen_at": "2026-12-12T04:46:10.383661+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+    "seen_at": "2026-12-12T04:46:10.383661+00:00"
+  },
+  {
+    "url": "https://www.semperis.com/blog/aligning-identity-resilience-with-five-eyes-active-directory-guidance",
+    "seen_at": "2026-12-12T04:46:10.383661+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+    "seen_at": "2026-12-12T04:46:10.383661+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+    "seen_at": "2026-12-12T04:46:10.383661+00:00"
   }
 ]
