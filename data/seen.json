@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-    "seen_at": "2026-12-05T19:40:37.395354+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-    "seen_at": "2026-12-05T19:40:37.395354+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-    "seen_at": "2026-12-05T19:40:37.395354+00:00"
-  },
-  {
-    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-    "seen_at": "2026-12-05T19:40:37.395354+00:00"
-  },
-  {
-    "url": "https://github.com/needlestack/lest-c64",
-    "seen_at": "2026-12-05T19:40:37.395354+00:00"
-  },
-  {
-    "url": "https://drawsolve.com/blog/building-with-ai",
-    "seen_at": "2026-12-05T19:40:37.395354+00:00"
-  },
-  {
     "url": "https://arxiv.org/abs/2612.06948",
     "seen_at": "2026-12-08T00:57:12.867506+00:00"
   },
@@ -322,5 +298,13 @@
   {
     "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
     "seen_at": "2026-12-12T04:46:10.383661+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "seen_at": "2026-12-13T03:31:10.391950+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2509.24372",
+    "seen_at": "2026-12-13T03:31:10.391950+00:00"
   }
 ]
