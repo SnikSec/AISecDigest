@@ -1,77 +1,5 @@
 [
   {
-    "url": "https://arxiv.org/abs/2612.06948",
-    "seen_at": "2026-12-08T00:57:12.867506+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-    "seen_at": "2026-12-08T00:57:12.867506+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2608.21049",
-    "seen_at": "2026-12-08T00:57:12.867506+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.23844",
-    "seen_at": "2026-12-08T00:57:12.867506+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.37500",
-    "seen_at": "2026-12-08T00:57:12.867506+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.31744",
-    "seen_at": "2026-12-08T00:57:12.867506+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-    "seen_at": "2026-12-08T00:57:12.867506+00:00"
-  },
-  {
-    "url": "https://isc.sans.edu/diary/rss/33582",
-    "seen_at": "2026-12-08T00:57:12.867506+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.07614",
-    "seen_at": "2026-12-08T00:57:12.867506+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.06638",
-    "seen_at": "2026-12-08T00:57:12.867506+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.07943",
-    "seen_at": "2026-12-08T00:57:12.867506+00:00"
-  },
-  {
-    "url": "https://github.com/advisories/ghsa-x88r-fhx7-52h6",
-    "seen_at": "2026-12-08T00:57:12.867506+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2604.02490",
-    "seen_at": "2026-12-08T00:57:12.867506+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-    "seen_at": "2026-12-08T00:57:12.867506+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.06438",
-    "seen_at": "2026-12-08T00:57:12.867506+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.07401",
-    "seen_at": "2026-12-08T00:57:12.867506+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.06430",
-    "seen_at": "2026-12-08T00:57:12.867506+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-    "seen_at": "2026-12-08T00:57:12.867506+00:00"
-  },
-  {
     "url": "https://arxiv.org/abs/2612.09322",
     "seen_at": "2026-12-08T22:48:01.122591+00:00"
   },
@@ -318,5 +246,29 @@
   {
     "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
     "seen_at": "2026-12-14T02:53:47.695887+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+    "seen_at": "2026-12-15T09:07:41.995439+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+    "seen_at": "2026-12-15T09:07:41.995439+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+    "seen_at": "2026-12-15T09:07:41.995439+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2401.10586",
+    "seen_at": "2026-12-15T09:07:41.995439+00:00"
+  },
+  {
+    "url": "https://nu-mcp.nubank.com.br",
+    "seen_at": "2026-12-15T09:07:41.995439+00:00"
+  },
+  {
+    "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator",
+    "seen_at": "2026-12-15T09:07:41.995439+00:00"
   }
 ]
