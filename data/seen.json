@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://arxiv.org/abs/2612.09322",
-    "seen_at": "2026-12-08T22:48:01.122591+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2607.24625",
-    "seen_at": "2026-12-08T22:48:01.122591+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.10624",
-    "seen_at": "2026-12-08T22:48:01.122591+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.11607",
-    "seen_at": "2026-12-08T22:48:01.122591+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.11046",
-    "seen_at": "2026-12-08T22:48:01.122591+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.10160",
-    "seen_at": "2026-12-08T22:48:01.122591+00:00"
-  },
-  {
-    "url": "https://github.com/advisories/ghsa-7fcv-4hr6-54fw",
-    "seen_at": "2026-12-08T22:48:01.122591+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-    "seen_at": "2026-12-08T22:48:01.122591+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-    "seen_at": "2026-12-08T22:48:01.122591+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-    "seen_at": "2026-12-08T22:48:01.122591+00:00"
-  },
-  {
     "url": "https://arxiv.org/abs/2612.11826",
     "seen_at": "2026-12-10T01:56:47.382858+00:00"
   },
@@ -270,5 +230,17 @@
   {
     "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator",
     "seen_at": "2026-12-15T09:07:41.995439+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+    "seen_at": "2026-12-16T05:25:13.561834+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+    "seen_at": "2026-12-16T05:25:13.561834+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+    "seen_at": "2026-12-16T05:25:13.561834+00:00"
   }
 ]
