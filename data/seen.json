@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://isc.sans.edu/diary/rss/33618",
-    "seen_at": "2026-12-14T02:53:47.695887+00:00"
-  },
-  {
-    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-    "seen_at": "2026-12-14T02:53:47.695887+00:00"
-  },
-  {
-    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
-    "seen_at": "2026-12-14T02:53:47.695887+00:00"
-  },
-  {
     "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
     "seen_at": "2026-12-15T09:07:41.995439+00:00"
   },
@@ -174,5 +162,65 @@
   {
     "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
     "seen_at": "2026-12-19T16:15:05.785252+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.30927",
+    "seen_at": "2026-12-21T20:34:11.607260+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.31030",
+    "seen_at": "2026-12-21T20:34:11.607260+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.29481",
+    "seen_at": "2026-12-21T20:34:11.607260+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.31188",
+    "seen_at": "2026-12-21T20:34:11.607260+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2606.20470",
+    "seen_at": "2026-12-21T20:34:11.607260+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.29683",
+    "seen_at": "2026-12-21T20:34:11.607260+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.29935",
+    "seen_at": "2026-12-21T20:34:11.607260+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.07943",
+    "seen_at": "2026-12-21T20:34:11.607260+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2610.00392",
+    "seen_at": "2026-12-21T20:34:11.607260+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.30341",
+    "seen_at": "2026-12-21T20:34:11.607260+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2610.37415",
+    "seen_at": "2026-12-21T20:34:11.607260+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.30760",
+    "seen_at": "2026-12-21T20:34:11.607260+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+    "seen_at": "2026-12-21T20:34:11.607260+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+    "seen_at": "2026-12-21T20:34:11.607260+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+    "seen_at": "2026-12-21T20:34:11.607260+00:00"
   }
 ]
