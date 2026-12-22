@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-    "seen_at": "2026-12-15T09:07:41.995439+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-    "seen_at": "2026-12-15T09:07:41.995439+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-    "seen_at": "2026-12-15T09:07:41.995439+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2401.10586",
-    "seen_at": "2026-12-15T09:07:41.995439+00:00"
-  },
-  {
-    "url": "https://nu-mcp.nubank.com.br",
-    "seen_at": "2026-12-15T09:07:41.995439+00:00"
-  },
-  {
-    "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator",
-    "seen_at": "2026-12-15T09:07:41.995439+00:00"
-  },
-  {
     "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
     "seen_at": "2026-12-16T05:25:13.561834+00:00"
   },
@@ -222,5 +198,49 @@
   {
     "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
     "seen_at": "2026-12-21T20:34:11.607260+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2511.17729",
+    "seen_at": "2026-12-22T18:29:16.136910+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.18401",
+    "seen_at": "2026-12-22T18:29:16.136910+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.32876",
+    "seen_at": "2026-12-22T18:29:16.136910+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.34533",
+    "seen_at": "2026-12-22T18:29:16.136910+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.31562",
+    "seen_at": "2026-12-22T18:29:16.136910+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.33934",
+    "seen_at": "2026-12-22T18:29:16.136910+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+    "seen_at": "2026-12-22T18:29:16.136910+00:00"
+  },
+  {
+    "url": "https://trustedsec.com/blog/an-unauthenticated-ztp-server-a-hash-hashcat-couldnt-crack-and-an-llm",
+    "seen_at": "2026-12-22T18:29:16.136910+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+    "seen_at": "2026-12-22T18:29:16.136910+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+    "seen_at": "2026-12-22T18:29:16.136910+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+    "seen_at": "2026-12-22T18:29:16.136910+00:00"
   }
 ]
