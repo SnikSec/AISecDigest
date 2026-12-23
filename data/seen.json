@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-    "seen_at": "2026-12-16T05:25:13.561834+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-    "seen_at": "2026-12-16T05:25:13.561834+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-    "seen_at": "2026-12-16T05:25:13.561834+00:00"
-  },
-  {
     "url": "https://arxiv.org/abs/2612.24427",
     "seen_at": "2026-12-16T20:34:09.031034+00:00"
   },
@@ -242,5 +230,17 @@
   {
     "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
     "seen_at": "2026-12-22T18:29:16.136910+00:00"
+  },
+  {
+    "url": "https://github.com/mitre-atlas/atlas-data/releases/tag/v2026.12",
+    "seen_at": "2026-12-23T18:24:06.344674+00:00"
+  },
+  {
+    "url": "https://github.com/advisories/ghsa-56qh-7rgp-wfgr",
+    "seen_at": "2026-12-23T18:24:06.344674+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+    "seen_at": "2026-12-23T18:24:06.344674+00:00"
   }
 ]
