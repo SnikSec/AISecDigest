@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://arxiv.org/abs/2612.28569",
-    "seen_at": "2026-12-18T17:04:42.576421+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.29131",
-    "seen_at": "2026-12-18T17:04:42.576421+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.28010",
-    "seen_at": "2026-12-18T17:04:42.576421+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.28362",
-    "seen_at": "2026-12-18T17:04:42.576421+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.29325",
-    "seen_at": "2026-12-18T17:04:42.576421+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-    "seen_at": "2026-12-18T17:04:42.576421+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.27557",
-    "seen_at": "2026-12-18T17:04:42.576421+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-    "seen_at": "2026-12-18T17:04:42.576421+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-    "seen_at": "2026-12-18T17:04:42.576421+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-    "seen_at": "2026-12-18T17:04:42.576421+00:00"
-  },
-  {
     "url": "http://loki.ws/code/2026/12/18/lid-1-5-0-what-else-did-i-just-break.html",
     "seen_at": "2026-12-19T16:15:05.785252+00:00"
   },
@@ -230,5 +190,29 @@
   {
     "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
     "seen_at": "2026-12-24T18:03:50.289071+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.38704",
+    "seen_at": "2026-12-25T18:05:52.947568+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2610.20417",
+    "seen_at": "2026-12-25T18:05:52.947568+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.38626",
+    "seen_at": "2026-12-25T18:05:52.947568+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.38128",
+    "seen_at": "2026-12-25T18:05:52.947568+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.33157",
+    "seen_at": "2026-12-25T18:05:52.947568+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.37946",
+    "seen_at": "2026-12-25T18:05:52.947568+00:00"
   }
 ]
