@@ -1,13 +1,5 @@
 [
   {
-    "url": "http://loki.ws/code/2026/12/18/lid-1-5-0-what-else-did-i-just-break.html",
-    "seen_at": "2026-12-19T16:15:05.785252+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-    "seen_at": "2026-12-19T16:15:05.785252+00:00"
-  },
-  {
     "url": "https://arxiv.org/abs/2612.30927",
     "seen_at": "2026-12-21T20:34:11.607260+00:00"
   },
@@ -214,5 +206,37 @@
   {
     "url": "https://arxiv.org/abs/2612.37946",
     "seen_at": "2026-12-25T18:05:52.947568+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.41368",
+    "seen_at": "2026-12-26T17:06:39.769766+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2511.06804",
+    "seen_at": "2026-12-26T17:06:39.769766+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.41397",
+    "seen_at": "2026-12-26T17:06:39.769766+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2512.08449",
+    "seen_at": "2026-12-26T17:06:39.769766+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.40277",
+    "seen_at": "2026-12-26T17:06:39.769766+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.40634",
+    "seen_at": "2026-12-26T17:06:39.769766+00:00"
+  },
+  {
+    "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+    "seen_at": "2026-12-26T17:06:39.769766+00:00"
+  },
+  {
+    "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+    "seen_at": "2026-12-26T17:06:39.769766+00:00"
   }
 ]
