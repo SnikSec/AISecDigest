@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://github.com/mitre-atlas/atlas-data/releases/tag/v2026.12",
-    "seen_at": "2026-12-23T18:24:06.344674+00:00"
-  },
-  {
-    "url": "https://github.com/advisories/ghsa-56qh-7rgp-wfgr",
-    "seen_at": "2026-12-23T18:24:06.344674+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-    "seen_at": "2026-12-23T18:24:06.344674+00:00"
-  },
-  {
     "url": "https://arxiv.org/abs/2612.38059",
     "seen_at": "2026-12-24T18:03:50.289071+00:00"
   },
@@ -174,5 +162,13 @@
   {
     "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
     "seen_at": "2026-12-29T19:22:33.796457+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+    "seen_at": "2026-12-30T23:21:04.987043+00:00"
+  },
+  {
+    "url": "https://isc.sans.edu/diary/rss/33662",
+    "seen_at": "2026-12-30T23:21:04.987043+00:00"
   }
 ]
