@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://arxiv.org/abs/2612.38704",
-    "seen_at": "2026-12-25T18:05:52.947568+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2610.20417",
-    "seen_at": "2026-12-25T18:05:52.947568+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.38626",
-    "seen_at": "2026-12-25T18:05:52.947568+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.38128",
-    "seen_at": "2026-12-25T18:05:52.947568+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.33157",
-    "seen_at": "2026-12-25T18:05:52.947568+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.37946",
-    "seen_at": "2026-12-25T18:05:52.947568+00:00"
-  },
-  {
     "url": "https://arxiv.org/abs/2612.41368",
     "seen_at": "2026-12-26T17:06:39.769766+00:00"
   },
@@ -114,5 +90,17 @@
   {
     "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
     "seen_at": "2026-12-31T19:14:13.227120+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "seen_at": "2027-01-01T19:13:42.611294+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "seen_at": "2027-01-01T19:13:42.611294+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "seen_at": "2027-01-01T19:13:42.611294+00:00"
   }
 ]
